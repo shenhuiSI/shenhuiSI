@@ -22,7 +22,7 @@
 | 项目 / Project | 简介 / Description |
 | --- | --- |
 | [**ArenaKeepRacing**](https://github.com/manyin6/ArenaKeepRacing) | 败者赛车：团灭后续跑、跑酷赛道、好友排行（1.4.2）<br>Keep racing after a wipe, parkour courses, friend board |
-| [**BlockIslandRace**](https://github.com/manyin6/BlockIslandRace) | 方块岛主题视觉与赛道生物（1.3.1）<br>Minecraft-style track visuals and mobs |
+| [**BlockIslandRace**](https://github.com/manyin6/BlockIslandRace) | 方块岛主题视觉与赛道生物（1.3.2）<br>Minecraft-style track visuals and mobs |
 | [**LoserRacePack**](https://github.com/manyin6/LoserRacePack) | 上面两个的合包，方便一起开房安装<br>Combined pack for easier install |
 | [**AddMoney**](https://github.com/manyin6/AddMoney) / [**AddCosmeticTokens**](https://github.com/manyin6/AddCosmeticTokens) | 局内货币 / 本机服饰币工具<br>Run currency and local cosmetic tokens |
 
