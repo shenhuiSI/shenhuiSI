@@ -7,6 +7,15 @@
 
 Published work you can open, install, or download.
 
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
+
 ## 败者赛车
 
 给 [R.E.P.O.](https://store.steampowered.com/app/3241660/REPO/) 写的 BepInEx 插件。团灭之后比赛继续，谁掉下去谁接着跑；方块岛把赛道和远处的海岛换成我的世界的样子。
@@ -46,3 +55,12 @@ Published work you can open, install, or download.
 离线背单词与安卓专注工具。用题目解锁屏幕，自带四级、六级、考研、雅思词库，数据留在手机里。当前 0.6.5。
 
 [仓库](https://github.com/manyin6/WordLock) · [下载 APK](https://github.com/manyin6/WordLock/releases/download/v0.6.5/WordLock-v0.6.5.apk)
+
+## GitHub 统计
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=manyin6&show_icons=true&hide_border=true&count_private=false#gh-light-mode-only" alt="GitHub 统计">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=manyin6&show_icons=true&hide_border=true&count_private=false&theme=github_dark#gh-dark-mode-only" alt="GitHub 统计">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manyin6&layout=compact&hide_border=true&count_private=false#gh-light-mode-only" alt="常用语言">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manyin6&layout=compact&hide_border=true&count_private=false&theme=github_dark#gh-dark-mode-only" alt="常用语言">
+</p>
